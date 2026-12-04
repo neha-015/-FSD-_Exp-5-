@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusKart - College Shopping</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-100 text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="bg-slate-900 text-white px-6 py-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold">
+            Campus<span class="text-emerald-400">Kart</span>
+        </h1>
+
+        <div class="flex gap-6">
+            <a href="#" class="hover:text-emerald-400">Shop</a>
+            <a href="#" class="hover:text-emerald-400">About</a>
+            <a href="#" class="hover:text-emerald-400">Contact</a>
+            <a href="#" class="hover:text-emerald-400">Cart (0)</a>
+        </div>
+    </nav>
+
+    <!-- Sale Banner -->
+    <section class="bg-emerald-600 text-white p-10 md:p-16 flex flex-col md:flex-row justify-between items-center gap-8">
+
+        <div class="text-center md:text-left">
+            <h2 class="text-4xl font-bold mb-4">College Sale</h2>
+
+            <p class="mb-5">
+                Up to 50% off on bags, books and more!
+            </p>
+
+            <a href="#products"
+               class="inline-block bg-yellow-400 text-black px-6 py-3 rounded-lg font-bold hover:bg-yellow-300">
+                Shop Now
+            </a>
+        </div>
+
+        <div class="bg-yellow-400 text-black rounded-xl p-10 text-3xl font-bold">
+            50% OFF
+        </div>
+
+    </section>
+
+    <!-- Why Shop With Us -->
+    <section class="grid grid-cols-1 sm:grid-cols-3 gap-4 p-6 text-center">
+
+        <div class="bg-white p-5 rounded-lg shadow">
+            <h3 class="text-emerald-600 font-bold text-xl">Free</h3>
+            <p>Delivery</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-lg shadow">
+            <h3 class="text-emerald-600 font-bold text-xl">7-Day</h3>
+            <p>Returns</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-lg shadow">
+            <h3 class="text-emerald-600 font-bold text-xl">COD</h3>
+            <p>Available</p>
+        </div>
+
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="p-6">
+
+        <h2 class="text-3xl font-bold text-center mb-8">
+            Campus Products
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Product 1 -->
+            <div class="bg-white rounded-lg shadow p-4">
+                <img src="https://placehold.co/300x200?text=Backpack"
+                     class="w-full h-40 object-cover rounded mb-3"
+                     alt="Backpack">
+                <h3 class="font-bold">Backpack</h3>
+                <p class="text-emerald-600 font-bold">Rs. 799</p>
+                <p class="line-through text-gray-500">Rs. 999</p>
+                <button class="w-full bg-emerald-600 text-white py-2 rounded mt-3 hover:bg-emerald-700">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="bg-white rounded-lg shadow p-4">
+                <img src="https://placehold.co/300x200?text=Notebook"
+                     class="w-full h-40 object-cover rounded mb-3"
+                     alt="Notebook">
+                <h3 class="font-bold">Notebook Set</h3>
+                <p class="text-emerald-600 font-bold">Rs. 199</p>
+                <p class="line-through text-gray-500">Rs. 299</p>
+                <button class="w-full bg-emerald-600 text-white py-2 rounded mt-3 hover:bg-emerald-700">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="bg-white rounded-lg shadow p-4">
+                <img src="https://placehold.co/300x200?text=Water+Bottle"
+                     class="w-full h-40 object-cover rounded mb-3"
+                     alt="Water Bottle">
+                <h3 class="font-bold">Water Bottle</h3>
+                <p class="text-emerald-600 font-bold">Rs. 349</p>
+                <p class="line-through text-gray-500">Rs. 449</p>
+                <button class="w-full bg-emerald-600 text-white py-2 rounded mt-3 hover:bg-emerald-700">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="bg-white rounded-lg shadow p-4">
+                <img src="https://placehold.co/300x200?text=Earphones"
+                     class="w-full h-40 object-cover rounded mb-3"
+                     alt="Earphones">
+                <h3 class="font-bold">Earphones</h3>
+                <p class="text-emerald-600 font-bold">Rs. 599</p>
+                <p class="line-through text-gray-500">Rs. 899</p>
+                <button class="w-full bg-emerald-600 text-white py-2 rounded mt-3 hover:bg-emerald-700">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="bg-white rounded-lg shadow p-4">
+                <img src="https://placehold.co/300x200?text=Lunch+Box"
+                     class="w-full h-40 object-cover rounded mb-3"
+                     alt="Lunch Box">
+                <h3 class="font-bold">Lunch Box</h3>
+                <p class="text-emerald-600 font-bold">Rs. 299</p>
+                <p class="line-through text-gray-500">Rs. 399</p>
+                <button class="w-full bg-emerald-600 text-white py-2 rounded mt-3 hover:bg-emerald-700">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="bg-white rounded-lg shadow p-4">
+                <img src="https://placehold.co/300x200?text=Calculator"
+                     class="w-full h-40 object-cover rounded mb-3"
+                     alt="Calculator">
+                <h3 class="font-bold">Calculator</h3>
+                <p class="text-emerald-600 font-bold">Rs. 499</p>
+                <p class="line-through text-gray-500">Rs. 699</p>
+                <button class="w-full bg-emerald-600 text-white py-2 rounded mt-3 hover:bg-emerald-700">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="bg-white rounded-lg shadow p-4">
+                <img src="https://placehold.co/300x200?text=Pen+Set"
+                     class="w-full h-40 object-cover rounded mb-3"
+                     alt="Pen Set">
+                <h3 class="font-bold">Pen Set</h3>
+                <p class="text-emerald-600 font-bold">Rs. 99</p>
+                <p class="line-through text-gray-500">Rs. 149</p>
+                <button class="w-full bg-emerald-600 text-white py-2 rounded mt-3 hover:bg-emerald-700">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="bg-white rounded-lg shadow p-4">
+                <img src="https://placehold.co/300x200?text=Study+Lamp"
+                     class="w-full h-40 object-cover rounded mb-3"
+                     alt="Study Lamp">
+                <h3 class="font-bold">Study Lamp</h3>
+                <p class="text-emerald-600 font-bold">Rs. 699</p>
+                <p class="line-through text-gray-500">Rs. 999</p>
+                <button class="w-full bg-emerald-600 text-white py-2 rounded mt-3 hover:bg-emerald-700">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white text-center p-6 mt-6">
+        <p>&copy; 2026 CampusKart. All Rights Reserved.</p>
+        <div class="mt-2">
+            <a href="#" class="hover:text-emerald-400 mx-2">About</a>
+            <a href="#" class="hover:text-emerald-400 mx-2">Contact</a>
+        </div>
+    </footer>
+
+</body>
+</html>
